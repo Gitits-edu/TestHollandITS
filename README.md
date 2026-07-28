@@ -18,8 +18,5 @@ Esta aplicación funciona del lado del cliente (Client-Side) alojada en GitHub P
 *   Google Apps Script (Backend para emails)
 *   GitHub Pages (Hosting)
 
-## Configuración y Despliegue
-Para desplegar este proyecto, consulta el archivo [walkthrough.md](walkthrough.md) incluido en el repositorio, donde se detallan los pasos para configurar el script de Google y GitHub Pages.
-
 ---
 **Desarrollado por**: Elizabeth López & CI Robótica ITS
